@@ -1,5 +1,3 @@
-# Capstone Introduction
-
 ## GraalVM - terminology (simplified)
 * Graal - An advanced optimizing just-in-time (JIT) compiler for Java 
 * GraalVM - A JVM distribution with GraalVM as the (tier 2) JIT compiler
